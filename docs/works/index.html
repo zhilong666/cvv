@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eeece2">
+  <meta name="description" content="潘志龙的四个个人创作项目，涵盖字体与纹样设计、空间装置、实验影像与绘画。">
+  <title>作品列表｜潘志龙</title>
+  <link rel="stylesheet" href="../studio.css">
+  <script type="importmap">{"imports":{"three":"../vendor/three/three.module.min.js"}}</script>
+  <script src="../studio.js" defer></script>
+  <script src="../stage.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="masthead" id="top">
+      <a class="wordmark" href="../" aria-label="回到作品集首页"><span class="symbol" aria-hidden="true"></span> 潘志龙</a>
+      <nav aria-label="作品集导航">
+        <a href="#work">作品 <span class="arrow arrow-down" aria-hidden="true"></span></a>
+        <button type="button" data-panel="info">关于 <span class="arrow arrow-up" aria-hidden="true"></span></button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="headline">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> 2024 · 个人创作</p>
+          <h1 id="headline">潘志龙<br><em>作品集</em></h1>
+          <p class="intro">从字体与纹样设计，到装置、影像和绘画。</p>
+          <a class="work-link" href="#work">作品精选 <span class="arrow arrow-down" aria-hidden="true"></span></a>
+        </div>
+        <div class="stage" id="stage">
+          <div class="stage-header">
+            <span>交互动效</span>
+            <span id="stage-status" role="status">动态</span>
+          </div>
+          <canvas id="sculpture" tabindex="0" aria-label="用拖动或方向键旋转奶蛙模型。" aria-describedby="stage-hint"></canvas>
+          <div class="stage-footer">
+            <span id="stage-hint">拖动旋转</span>
+            <div class="stage-controls">
+              <button type="button" id="reset" aria-label="重置视角" title="重置视角">↺</button>
+              <button type="button" id="lock" aria-label="锁定视角" aria-pressed="false"><span class="lock-dot" aria-hidden="true"></span><span id="lock-text">锁定</span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="work-section" id="work" aria-labelledby="work-title">
+        <div class="section-head">
+          <h2 id="work-title">作品精选</h2>
+          <span>四个项目</span>
+        </div>
+        <div class="work-grid"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a href="#top">回到顶部 ↑</a>
+      <button type="button" data-panel="credits">作品来源 <span class="arrow" aria-hidden="true"></span></button>
+    </footer>
+  </div>
+
+  <dialog id="panel" aria-labelledby="panel-title">
+    <div class="project-read-progress" aria-hidden="true"></div>
+    <div class="dialog-header">
+      <h2 id="panel-title"></h2>
+      <button type="button" id="close-panel" autofocus aria-label="关闭">✕</button>
+    </div>
+    <div id="panel-content"></div>
+  </dialog>
+</body>
+</html>
